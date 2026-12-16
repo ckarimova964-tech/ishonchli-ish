@@ -11,7 +11,7 @@
   "status": true,
   "work_days_of_week": 5,
   "created_at": "2026-12-14 10:20:20",
-  "updated_at": "2026-12-15 12:56:39",
+  "updated_at": "2026-12-16 09:54:54",
   "occupation_name_uz": "Armaturshik",
   "occupation_name_cyrl": "Арматуршик",
   "occupation_name_en": "Fitter",
@@ -53,7 +53,7 @@
    "status": true,
    "work_days_of_week": 5,
    "created_at": "2026-12-14 10:20:20",
-   "updated_at": "2026-12-15 12:56:39",
+   "updated_at": "2026-12-16 09:54:54",
    "occupation_name_uz": "Armaturshik",
    "occupation_name_cyrl": "Арматуршик",
    "occupation_name_en": "Fitter",
@@ -127,7 +127,6 @@
    "skill_info": "Арматураларни кесиш, эгиш ва боғлаш, арматура каркасларини йиғиш ва ўрнатиш.",
    "personal_qualities": "Баландликда ишлашга тиббий жиҳатдан яроқли бўлиш.",
    "check_languages": [
-    "Инглиз",
     "Рус"
    ],
    "is_passport_abroad": 1,
@@ -169,7 +168,7 @@
    "personal_qualities_en": "Баландликда ишлашга тиббий жиҳатдан яроқли бўлиш.",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 312,
+   "applications_count": 414,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -383,7 +382,7 @@
    "personal_qualities_en": "Масъулиятли, меҳнатсевар, эҳтиёткор ва ўрганишга тайёр.",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 84,
+   "applications_count": 86,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -801,7 +800,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 1053,
+   "applications_count": 1058,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -1009,7 +1008,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 597,
+   "applications_count": 600,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -1217,7 +1216,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 530,
+   "applications_count": 532,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -1425,7 +1424,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 778,
+   "applications_count": 779,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -1633,7 +1632,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 397,
+   "applications_count": 399,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -1841,7 +1840,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 724,
+   "applications_count": 726,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -2049,7 +2048,7 @@
    "personal_qualities_en": "Жисмонан бақувват, жамоавий ишлаш кўникмаси, ҳафталик хизмат сафарларига тайёр бўлиш, меҳнатсеварлик, ишончлилик ва аниқлик",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 1139,
+   "applications_count": 1144,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -2257,7 +2256,7 @@
    "personal_qualities_en": "mas'uliyatli, do'stona, jamoada ishlash, rahmdil va mehribonlik hamda samarali muloqot qila olish",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 1120,
+   "applications_count": 1122,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
@@ -2465,7 +2464,7 @@
    "personal_qualities_en": "Халоллик.",
    "is_interested_vacancy": 0,
    "is_applicantion": 0,
-   "applications_count": 451,
+   "applications_count": 452,
    "language_certificate_label": {
     "value": "2",
     "module": "language_certificate",
